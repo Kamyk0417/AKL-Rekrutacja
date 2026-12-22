@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 #bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+=======
+#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+>>>>>>> test
 
 import json
 import logging
