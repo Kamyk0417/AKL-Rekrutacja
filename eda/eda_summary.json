@@ -1,0 +1,16 @@
+{
+  "dataset_dir": "dataset",
+  "frames": 138045,
+  "frames_with_targets": 138045,
+  "splits": {
+    "train": 81961,
+    "val": 56084
+  },
+  "objects": 1201335,
+  "class_counts": {
+    "car": 995038,
+    "van": 89679,
+    "bus": 96872,
+    "others": 19746
+  }
+}
