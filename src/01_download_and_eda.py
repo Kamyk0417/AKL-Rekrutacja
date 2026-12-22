@@ -1,9 +1,3 @@
-<<<<<<< HEAD
-#bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
-=======
-#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
->>>>>>> test
-
 import json
 import logging
 import subprocess
