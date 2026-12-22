@@ -1,0 +1,9 @@
+path: dataset_fast
+train: images/train
+val: images/val
+nc: 4
+names:
+  0: car
+  1: van
+  2: bus
+  3: others

@@ -1,9 +1,10 @@
 __pycache__/
 *.pyc
-runs/
+runs/sweep/
 weights/
 dataset*/
 *.pt
 *.cache
 .idea/
 .vscode/
+wandb/

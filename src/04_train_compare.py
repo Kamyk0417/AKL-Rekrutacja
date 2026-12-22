@@ -27,10 +27,10 @@ DEFAULTS = {
     "epochs": 30,
     "imgsz": 416,
     "batch": 8,
-    "lr": 0.01,
+    "lr": 0.001,
     "weight_decay": 0.0005,
-    "warmup_epochs": 3.0,
-    "subset_size": 2000,
+    "warmup_epochs": 1.0,
+    "subset_size": 5000,
     "models": "yolov8n,yolov8m",
 }
 SEED = 0
@@ -51,7 +51,7 @@ def parse_args():
     p.add_argument("--epochs", type=int, default=DEFAULTS["epochs"])
     p.add_argument("--imgsz", type=int, default=DEFAULTS["imgsz"])
     p.add_argument("--batch", type=int, default=DEFAULTS["batch"])
-    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--workers", type=int, default=0)
     p.add_argument("--device", default="0")
     p.add_argument("--allow-cpu", action="store_true")
     p.add_argument("--models", default=DEFAULTS["models"])
